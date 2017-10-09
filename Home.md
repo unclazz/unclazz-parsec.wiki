@@ -4,7 +4,7 @@
 
 次に示すのはこのライブラリの主要コンポーネントとなるクラスもしくはインターフェースです。 多くが `org.unclazz.parsec` パッケージに含まれています。
 
-![クラス図](images/class-diagram1.png)
+![クラス図](images/class-diagram-1.png)
 
 クラス|説明
 ---|---

@@ -11,4 +11,4 @@
 `Context`はこれらのパーサーに対して、入力データソースである`TextReader`へのアクセスや、
 デバッグのためのログ出力機能、空白文字などの自動スキップ機能を提供します。
 
-![クラス図](images/class-diagram2.png)
+![クラス図](images/class-diagram-2.png)
