@@ -460,6 +460,12 @@ assertThat(r.end().index(), is(4));//文字位置はあくまでも元のパー�
 これらのケースでは`lazy(...)`ファクトリーメソッドを使用します：
 
 ```java
+// パーサーを戻り値とするメソッド
+Parser createHello() {
+	return keyword("hello");
+}
+
+// lazy(...)を使用したロジック
 Parser p = lazy(this::createHello);
 Result r1 = p.parse("hello ");
 Result r2 = p.parse("hallo ");
